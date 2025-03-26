@@ -1,5 +1,5 @@
 # To print hello world in JAVA
-
+```
 // A Java program to print "Hello World" 
 public class GFG { 
     public static void main(String args[]) 
@@ -9,3 +9,4 @@ public class GFG {
 }
 
 // Output:"Hello World"
+```
